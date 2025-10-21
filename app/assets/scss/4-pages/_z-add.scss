@@ -1,0 +1,785 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  追加修正　2023.11.17
+  ----------------
+*/
+
+@media (min-width: 1181px) {
+
+  .top .hero {
+  /*  background-position: center top;
+    background-size: contain;*/
+  }
+  
+  .top .hero .containers {
+    padding: 2.77778vw 0;
+  }
+  
+  .top .hero .item {
+    max-width: 75vw;
+    margin: auto;
+  }
+  
+  .top .hero .ttl-primary {
+    font-size: 2.91667vw;
+    margin-bottom: 2.08333vw;
+  }
+  
+  .top .reason02 .containers {
+    width: 80.55556vw;
+    padding: 0;
+  }
+  
+  .top .reason02 .item {
+    margin-bottom: 1.38889vw;
+  }
+  
+  .top .reason02 .item__box {
+    width: auto;
+    padding: 0 4.72222vw;
+  }
+  
+  .top .reason02 .item__box:not(:last-child) {
+    margin-right: 2.08333vw;
+  }
+  
+  .top .reason02 .item__box:before {
+    content: "";
+    position: absolute;
+    background: url("../img/top/bg-kanmuri-left.png") no-repeat 0 0 / 100% auto;
+    width: 3.54167vw;
+    height: 8.33333vw;
+    top: 0;
+    left: 0;
+    margin: 0;
+  }
+  
+  .top .reason02 .item__box:after {
+    content: "";
+    position: absolute;
+    background: url("../img/top/bg-kanmuri-right.png") no-repeat 0 0 / 100% auto;
+    width: 3.54167vw;
+    height: 8.33333vw;
+    top: 0;
+    right: 0;
+    margin: 0;
+  }
+  
+  .top .reason02 .item__box--ttl {
+    margin-bottom: 0.55556vw;
+  }
+  
+  .top .reason02 .item__box--txt span {
+    font-size: 4.72222vw;
+  }
+  
+  .top .reason02 .item__box--cation {
+    font-size: .97222vw;
+    text-align: right;
+    font-weight: 600;
+    position: relative;
+    z-index: 5;
+    top: 0;
+  }
+  
+  .top .hero__btn .ctabtn .more {
+    font-size: 1.38889vw;
+    width: 26.38889vw;
+    margin: 0;
+  }
+  
+  .top .hero__btn .ctabtn .more+* {
+    margin-left: 1.04167vw;
+  }
+    
+}
+    
+.comingsoon {
+  text-align: center;
+  font-weight: 700;
+  font-size: 30px;
+  padding: 200px 0;
+}
+
+@media (max-width: 1180px) {
+  .comingsoon {
+    font-size: 5vw;
+    padding: 100px 0;
+  }
+}
+
+@media (max-width: 1180px) and (min-width: 750px) {
+  .comingsoon {
+    font-size: 3vw;
+    padding: 200px 0;
+  }
+}
+
+
+@media (max-width: 1180px) {
+
+  .about .basic-information__price--body.scroll-contents {
+    width: 150%;
+  }
+  
+  .about .basic-information__price--body .table-header__wrap:first-of-type,
+  .about .basic-information__price--body .table-body__wrap--flex6:first-of-type {
+      width: 30%;
+  }
+
+}
+    
+@media (max-width: 1180px) and (min-width: 750px) {
+    
+  /* header */
+  header #gloval-nav ul {
+    font-size: 2.666vw;
+  }
+  
+  /* footer */
+  footer .nav__box {
+    font-size: 2.133vw;
+  }
+  
+  footer .aside {
+    font-size: 2.133vw;
+  }
+  
+  footer .aside__copy {
+    font-size: 2.133vw;
+  }
+  
+  .ttl-tertiary {
+    font-size: 2.666vw;
+  }
+
+  .column .blogList .ttl-tertiary {
+    font-size: 3.2vw;
+  }
+
+  .column .blogList .item__ttl {
+    font-size: 2.666vw;
+  }
+
+  .column .blogList .more {
+    width: 400px;
+    font-size: 2.666vw;
+    padding: 19px 17px;
+  }
+  
+  /* breadcrumbs */
+  .about .breadcrumbs>*,
+  .case .breadcrumbs>*,
+  .faq .breadcrumbs>*,
+  .general .breadcrumbs>*,
+  .agency .breadcrumbs>*,
+  .school .breadcrumbs>* {
+    font-size: 2.133vw;
+  }
+  
+  /* ttl-primary */
+  .top .hero .ttl-primary,
+  .about .hero .ttl-primary,
+  .case .hero .ttl-primary,
+  .contact .hero .ttl-primary,
+  .reserve .hero .ttl-primary,
+  .faq .hero .ttl-primary,
+  .sitemap .hero .ttl-primary,
+  .column .hero .ttl-primary,
+  .general .hero .ttl-primary,
+  .agency .hero .ttl-primary,
+  .school .hero .ttl-primary {
+    font-size: 5vw;
+  }
+  
+  
+  /* top */
+  .top .reason02 .item__box--ttl,
+  .case .reason02 .item__box--ttl,
+  .agency .reason02 .item__box--ttl {
+    font-size: 3.466vw;
+  }
+  
+  .top .reason02 .item__box,
+  .case .reason02 .item__box,
+  .agency .reason02 .item__box {
+    font-size: 2.666vw;
+  }
+  
+  .top .reason02 .item__box:not(:last-child),
+  .case .reason02 .item__box:not(:last-child),
+  .agency .reason02 .item__box:not(:last-child) {
+    margin: 0 1vw 3vw;
+  }
+  
+  .top .reason02 .item__box:before,
+  .case .reason02 .item__box:before,
+  .agency .reason02 .item__box:before {
+    width: 51px;
+    height: 120px;
+  }
+  
+  .top .reason02 .item__box:after,
+  .case .reason02 .item__box:after,
+  .agency .reason02 .item__box:after {
+    width: 51px;
+    height: 120px;
+  }
+  
+  
+  .top .reason02 .item__box--txt span,
+  .case .reason02 .item__box--txt span,
+  .agency .reason02 .item__box--txt span {
+    font-size: 8vw;
+  }
+  
+  .top .reason02 .item__box--cation,
+  .case .reason02 .item__box--cation,
+  .agency .reason02 .item__box--cation {
+    font-size: 1.866vw;
+  }
+  
+  .top .hero__btn .ctabtn .more,
+  .about .hero__btn .ctabtn .more {
+    font-size: 2.666vw;
+  }
+  
+  .top .needs .card__wrap--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .top .needs .card__wrap--ttl:after {
+    bottom: 10px;
+  }
+  
+  .more {
+    font-size: 2.666vw;
+  }
+  
+  .lead {
+    font-size: 2.666vw;
+  }
+  
+  .top .reserve .lead {
+    font-size: 2.666vw;
+  }
+  
+  .ttl-secondary {
+    font-size: 3.733vw;
+  }
+  
+  .latest .item__ttl {
+    font-size: 2.133vw;
+  }
+  
+  .top .dl-catalog .item .lead {
+    font-size: 1.866vw;
+  }
+  
+  .top .dl-catalog .item .more {
+    font-size: 2.133vw;
+  }
+  
+  .top .faq dl .question,
+  .faq .faq-all dl .question {
+    font-size: 2.666vw;
+  }
+  
+  .top .faq dl .question:before,
+  .faq .faq-all dl .question:before {
+    font-size: 2.666vw;
+  }
+  
+  .top .faq__txt,
+  .faq .faq-all__txt {
+    font-size: 2.666vw;
+  }
+  
+  .faq .faq-all__txt--caution {
+    font-size: 2.133vw;
+  }
+  
+  .faq .faq-all .item__box--ttl {
+    font-size: 2.133vw;
+  }
+  
+  .faq .faq-all .item__box--txt {
+    font-size: 2.133vw;
+  }
+  
+  
+  .top .faq dl .answer,
+  .faq .faq-all dl .answer {
+    font-size: 2.666vw;
+  }
+  
+  .top .faq__wrap a,
+  .faq .faq-all a,
+  .faq .faq-all a.more,
+  .faq .faq-all a.pdf {
+    font-size: 2.666vw;
+  }
+  
+  .top .reserve .wrapper li {
+    font-size: 2.666vw;
+    padding-left: 3vw;
+  }
+  
+  .top .reserve .wrapper li:after {
+    top: 1.2vw;
+  }
+  
+  .top .reserve .more {
+    width: auto;
+  }
+  
+  .inquiry04 .item__box--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .inquiry04 .item__box--txt {
+    font-size: 2.133vw;
+  }
+  
+  .inquiry04 .item__box--txt a {
+    font-size: 2.133vw;
+  }
+  
+  /* about */
+  .about .anc__box li {
+    font-size: 2vw;
+    line-height: 1.2;
+    width: -webkit-calc(25% - 20px);
+    width: calc(25% - 20px);
+  }
+  
+  .about .anc__box li span {
+    font-size: 2vw;
+  }
+  
+  .about .ttl-secondary {
+    font-size: 3.733vw;
+  }
+  
+  .about .desc .sec01__box h3 {
+    font-size: 3.733vw;
+  }
+  
+  .about .desc .sec01__box h4 {
+    font-size: 2.666vw;
+  }
+  
+  .about .play .item__box--ttl {
+    font-size: 3.733vw;
+  }
+  
+  .about .play .item__box--txt {
+    font-size: 2.666vw;
+  }
+  
+  .about .play .item__box--caution {
+    font-size: 2.133vw;
+  }
+  
+  .about .basic-information__block .ttl-tertiary {
+    font-size: 3.2vw;
+  }
+  
+  .about .basic-information__guidance dt {
+    font-size: 3.2vw;
+  }
+  
+  .about .basic-information__guidance dd em {
+    font-size: 3.2vw;
+  }
+  
+  
+  .about .basic-information__guidance dd span {
+    font-size: 2.133vw;
+  }
+  
+  .about .basic-information__price--heading__ttl {
+    font-size: 2.666vw;
+  }
+  
+  .about .basic-information__price--body .table-header__wrap {
+    font-size: 2.133vw;
+  }
+  
+  .about .basic-information__price--body .table-header__wrap--flex6 span {
+    font-size: 2.133vw;
+  }
+  
+  .about .basic-information__price--body .table-header__wrap--flex5 span {
+    font-size: 2.133vw;
+  }
+
+  .about .basic-information__price--body .table-header__wrap.weekday span,
+  .about .basic-information__price--body .table-header__wrap.holiday span,
+  .about .basic-information__price--body .table-header__wrap.hs span {
+    font-size: 2.133vw;
+    height: auto;
+  }
+  
+  .about .basic-information__price--body .table-body__wrap,
+  .about .basic-information__price--body .table-body__wrap:first-of-type {
+    font-size: 2.133vw;
+  }
+  
+  .about .basic-information__price--body .table-body__wrap:first-of-type span {
+    font-size: 2.133vw;
+  }
+  
+  .about .basic-information__price--body.scroll-contents {
+    width: 150%;
+  }
+  
+  .about .basic-information__price--body .table-header__wrap--flex6,
+  .about .basic-information__price--body .table-body__wrap--flex6 {
+    width: 23%;
+  }
+
+  .about .basic-information__price--body .table-header__wrap--flex5,
+  .about .basic-information__price--body .table-body__wrap--flex5 {
+    width: 23%;
+  }
+  
+  .about .basic-information__price--body .table-header__wrap:first-of-type,
+  .about .basic-information__price--body .table-body__wrap--flex6:first-of-type,
+  .about .basic-information__price--body .table-body__wrap--flex5:first-of-type {
+    width: 35%;
+  }
+  
+  .about .basic-information__price--caution,
+  .about .basic-information__price--caution-pink {
+      font-size: 2.133vw;
+  }
+  
+  .about .basic-information .ctabtn .more {
+      font-size: 2.666vw;
+  }
+  
+  .about .photo-service__txt {
+    font-size: 2.666vw;
+  }
+  
+  .about .food-ticket .sec01__box h3 {
+    font-size: 2.666vw;
+  }
+  
+  .about .food-ticket__caution {
+    font-size: 2.133vw;
+  }
+  
+  .about .food-ticket .ctabtn .more {
+    font-size: 2.666vw;
+  }
+  
+  /* case */
+  .case .hero__lead {
+    font-size: 2.666vw;
+  }
+  
+  .case .ttl-secondary,
+  .case .from-our-guests .ttl-secondary {
+    font-size: 3.733vw;
+  }
+  
+  .case .from-our-guests .ttl-tertiary {
+    font-size: 2.666vw;
+    width: 40vw;
+  }
+  
+  .case .from-our-guests .item__box--ttl {
+    font-size: 3.2vw;
+  }
+  
+  .case .from-our-guests .item__box--txt {
+    font-size: 2.666vw;
+  }
+  
+  .case .from-our-guests .item__box--check-list li {
+    font-size: 2.666vw;
+  }
+  
+  .case .from-our-guests .item__box--check-list li:before {
+    top: 2vw;
+  }
+  
+  .case .from-our-guests .item__box--list li {
+    font-size: 2.666vw;
+  }
+  
+  .case .point .ttl-secondary {
+    font-size: 3.733vw;
+  }
+  
+  .element .item__box--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .element .item__box--num {
+    font-size: 2.666vw;
+  }
+  
+  /* contact */
+  .contact .hero__lead {
+    font-size: 2.666vw;
+  }
+  
+  .thanks .ttl-primary-lower {
+    font-size: 3.2vw;
+  }
+  
+  /* thanks */
+  .thanks .lead {
+    font-size: 2.666vw;
+  }
+  
+  .thanks .more {
+    font-size: 2.666vw;
+  }
+  
+  
+  /* faq */
+  .faq .hero__lead {
+    font-size: 2.666vw;
+  }
+  
+  .faq .hero__btn .ctabtn .more {
+    font-size: 2.666vw;
+  }
+  
+  .faq .anc__box li {
+    font-size: 2.666vw;
+  }
+  
+  /* sitemap */
+  .sitemap .nav__box--ttl span {
+    font-size: 3.2vw;
+  }
+  
+  .sitemap .nav__box--list li,
+  .sitemap .nav__box--list li span a {
+    font-size: 2.666vw;
+  }
+  
+  
+  /* column */
+  .column .hero__lead {
+    font-size: 2.666vw;
+  }
+  
+  .column .grid__card--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .time {
+    font-size: 2.133vw;
+  }
+  
+  .column .single__h1 {
+    font-size: 3.2vw;
+  }
+  
+  .column .single__lead {
+    font-size: 2.666vw;
+  }
+  
+  .column .single__toc--ttl {
+    font-size: 3.2vw;
+  }
+  
+  .column .single__toc dl dt,
+  .column .single__toc dl dd {
+    font-size: 2.666vw;
+  }
+  
+  .column .single__h2 span {
+    font-size: 3.2vw;
+  }
+  
+  .column .single__ttl {
+    font-size: 2.666vw;
+  }
+  
+  .column .single__txt {
+    font-size: 2.666vw;
+  }
+  
+  .column .single__h3 {
+    font-size: 2.666vw;
+  }
+  
+  .column .single .useful .item__box--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .column .single .useful .more {
+    font-size: 2.666vw;
+  }
+  
+  .ctabtn .balloon__txt {
+    font-size: 2.133vw;
+  }
+  
+  /* general */
+  .general .hero .speech-bubble__txt {
+    font-size: 3.2vw;
+  }
+  
+  .general .hero__btn .ctabtn .more {
+    font-size: 2.666vw;
+  }
+  
+  .general .ttl-secondary {
+    font-size: 3.2vw;
+  }
+  
+  .general .place .item__box--ttl,
+  .agency .place .item__box--ttl,
+  .school  .place .item__box--ttl {
+    font-size: 3.2vw;
+  }
+  
+  .general .place .item__box--txt em,
+  .agency .place .item__box--txt em,
+  .school  .place .item__box--txt em {
+    font-size: 2.666vw;
+  }
+  
+  .general .place .item__box--txt span,
+  .agency .place .item__box--txt span,
+  .school  .place .item__box--txt span {
+    font-size: 2.133vw;
+  }
+  
+  .general .place .item__box--wrap small,
+  .agency .place .item__box--wrap small,
+  .school  .place .item__box--wrap small {
+    font-size: 2.133vw;
+    width: 16vw;
+  }
+  
+  .general .needs .card__wrap--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .general .needs .attention,
+  .school .needs .attention {
+    font-size: 2.666vw;
+  }
+  
+  .general .general-program .item__box--txt {
+    font-size: 2.666vw;
+  }
+  
+  .general .general-program .item__box--caution {
+    font-size: 2.133vw;
+  }
+  
+  /* agency */
+  .agency .hero .speech-bubble__txt {
+    font-size: 3.2vw;
+  }
+  
+  .agency .hero__btn .ctabtn .more {
+    font-size: 2.666vw;
+  }
+  
+  .agency .ttl-secondary {
+    font-size: 3.2vw;
+  }
+  
+  .agency .needs .card__wrap--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .agency .needs .attention {
+    font-size: 2.666vw;
+  }
+  
+  .symmetry .item__box--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .symmetry .item__box--txt {
+    font-size: 2.666vw;
+  }
+  
+  /* school */
+  .school .hero .speech-bubble__txt {
+    font-size: 3.2vw;
+  }
+  
+  .school .hero__btn .ctabtn .more {
+    font-size: 2.666vw;
+  }
+  
+  .school .ttl-secondary {
+    font-size: 3.2vw;
+  }
+  
+  .school .introduction__video--caution {
+    font-size: 2.133vw;
+  }
+  
+  .school .introduction .item .ttl-tertiary {
+    font-size: 3.2vw;
+  }
+  
+  .school .introduction .item__box--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .school .introduction .item__box--txt {
+    font-size: 2.133vw;
+  }
+  
+  .school .needs .card__wrap--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .school .school-program .item__box--ttl {
+    font-size: 2.666vw;
+  }
+  
+  .school .school-program .item__box--txt {
+    font-size: 2.666vw;
+  }
+  
+  .school .school-program .item__box--list {
+    font-size: 2.666vw;
+  }
+  
+  .school .school-program .item__box--list span {
+    font-size: 2.666vw;
+    margin: 0 4px 0 0;
+  }
+  
+  .school .school-program .item .ttl-tertiary--border span {
+    font-size: 2.133vw;
+  }
+  
+  .school .school-program .item__box--txt--sdgs>* {
+    font-size: 2.133vw;
+  }
+    
+}
+
+@media #{vars.$sp-m} {
+  .column .blogList .ttl-tertiary {
+    font-size: 2.666vw;
+  }
+
+  .column .blogList .item__ttl {
+    font-size: 14px;
+  }
+
+  .column .blogList .more {
+    width: 240px;
+    font-size: 14px;
+    padding: 12px 17px;
+  }
+}

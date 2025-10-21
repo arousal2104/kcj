@@ -1,0 +1,222 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# 共通パーツ用相対パスの設定 #}
+{% set path = "../" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main id="page002" class="column">
+  <section class="column__wrapper">
+      <div class="containers flex">
+
+          <!-- 投稿記事詳細メイン -->
+          <article class="main-conts single">
+
+              <h1 class="single__h1">キッザニア経験とキャリア教育の認識<br>職業体験を意味あるものにするには</h1>
+
+              <div class="flex fS aiC gap30 single__time">
+                <span class="time">2024.5.17</span>
+                <span class="cat">学びのヒント</span>
+                <a href="https://www.facebook.com/KidZania.japan" target="_blank" class="sns"><img src="../assets/img/column/fb.png" alt=""></a>
+              </div>
+
+              <!-- SNSシェアボタン -->
+              <!-- <ul class="flex gap20 fS aiC sns-share">
+                <li><a href="https://line.me/R/ti/p/%40nvd0117y" target="_blank"><img src="../assets/img/common/icon-line.svg" alt="LINE"></a></li>
+                <li><a href="https://www.facebook.com/KidZania.japan/" target="_blank"><img src="../assets/img/common/icon-facebook.svg" alt="facebook"></a></li>
+                <li><a href="https://twitter.com/kidzania_t" target="_blank"><img src="../assets/img/common/icon-twitter.svg" alt="Twitter"></a></li>
+                <li><a href="https://www.instagram.com/kidzaniajapan/" target="_blank"><img src="../assets/img/common/icon-instagram.svg" alt="Instagram"></a></li>
+              </ul> -->
+
+              <div class="single__lead">こども達のより良い未来へ向けてキャリア教育に熱心に取り組まれている先生が数多くいらっしゃいますが、こうしたキャリア教育はこども達の記憶に残るのでしょうか。<br>そこで、キッザニアで職業体験をしたことがある人とない人のキャリア教育への認識に関する調査を行った結果や、こども達がキャリアに関連した体験を自分ごと化する方法など、研究をご監修くださった立石 慎治先生にお伺いしました。</div>
+
+              <div class="single__img"><img src="../assets/img/column/img-interview12.jpg" alt="職業体験" class="full"></div>
+
+              <div class="single__toc">
+                  <div class="single__toc--ttl">目次</div>
+                  <dl>
+                      <dt><a href="#page002-1">大人になってからも息づくキッザニアでの経験、そして未来へ<br><small>【監修者紹介】立石 慎治 先生　<span>（筑波大学 図書館情報メディア系  助教）</span></small></a></dt>
+                      <dd>
+                          <ul>
+                              <li><a href="#page002-1-3">体験するとまなびの興味も広がる？</a></li>
+                              <li><a href="#page002-1-1">キッザニア経験がある人のキャリア教育に関する認識</a></li>
+                              <li><a href="#page002-1-2">“体験”だけじゃない｜職業体験を自分ごととして捉えてもらうには</a></li>
+                          </ul>
+                      </dd>
+                      <dt><a href="#page002-2">キッザニアでさまざまな職業を体験するメリットとは？</a></dt>
+                      <dd>
+                          <ul>
+                              <li><a href="#page002-2-1">キッザニア体験が将来のキャリア教育の土台作りに</a></li>
+                              <li><a href="#page002-2-2">職業キャリア自律性が今大切な理由</a></li>
+                              <li><a href="#page002-2-3">キャリア教育でこどもの自律性を育む上で大人が気を付けること</a></li>
+                          </ul>
+                      </dd>
+                  </dl>
+              </div>
+
+              <h2 id="page002-1" class="single__h2"><span>大人になってからも息づくキッザニアでの経験、<br>そして未来へ<br>【監修者紹介】立石 慎治 先生<br>（筑波大学 図書館情報メディア系  助教）</span></h2>
+
+              <div class="single__img"><img src="../assets/img/column/img-interview01.png" alt="" class="w30p"><br></div>
+
+              <div class="single__txt">
+                <p>広島大学大学院教育学研究科修了。博士（教育学）。東北大学高等教育研究開発センター助教、国立教育政策研究所生徒指導・進路指導研究センター研究員、同高等教育研究部主任研究官を経て、2020年4月より筑波大学教学マネジメント室助教。2024年4月より現職。専門はキャリア教育論、高等教育論。</p>
+
+                <h3 id="page002-1-3" class="single__h3">体験するとまなびの興味も広がる？</h3>
+
+                <p class="cB"><a href="https://www.kidzania.jp/corporate/common/pdf/KidZania_wp_2023.pdf" target="_blank">キッザニア白書2023</a>では、大人になったキッザニア卒業生1,000人にアンケート調査を実施し、小・中学生時代のキャリアに関連する記憶について伺いました。その中で、キャリアを考える授業があったか・なかったか、それが楽しかったかどうか、という結果がとても興味深かったので、詳しく解説していただけますでしょうか？</p>
+                <p>注目したいのが、「小学生のときに『自分のキャリアを考える授業』はあったか」（図1）という問いに対する結果です。3〜6歳の就学前の段階や7～9歳の小学校低学年の段階でキッザニア経験があると、「あった」と答える割合が多いです。また、「覚えていない」が少ないことも興味深いです。キッザニア体験があるほうが、小学校での『自分のキャリアを考える』機会を認識していること、思い出せることが結果から示唆されています。小学校での学習経験を覚えているのは、キッザニアの街の中で自分の興味に気づいたりすることで、自分を知る基盤になったのかもしれません。</p>
+              </div>
+
+              <div class="single__img full"><img src="../assets/img/column/img-interview02.png" alt="" class="full"></div>
+
+              <h3 id="page002-1-1" class="single__h3">キッザニア経験のない人のキャリア教育に関する認識</h3>
+
+              <div class="single__txt">
+                <p>一方で、キッザニア経験のない人はキャリアに関する授業について、「なかった」と答えている割合が多いことにも注目したいところです。先生方が学校の教育活動のなかにキャリアを考える機会を設けようと御尽力されているのは承知していますが、なかなかこども達に実感されづらいということなのかもしれません。</p>
+
+                <div class="single__img full"><img src="../assets/img/column/img-interview14.jpg" alt="" class="full"></div>
+
+                <p>学校を卒業して以降は、自分でその職業や役割が自分にとってどんな意味があるのかを考え、選択しなければなりません。キッザニア体験を通じて、キャリアに関わる役割や経験が自分にとってどのような意味があるのかを理解し、興味の対象を自分で選ぶことが、小学校の学習にも関連するのだとしたら、すごく意義深い結果だと思います。</p>
+              </div>
+
+              <h3 id="page002-1-2" class="single__h3">“体験”だけじゃない｜職業体験を自分ごととして捉えてもらうには</h3>
+
+              <div class="single__txt">
+                <p class="cB">キッザニアでは、学校と連動した事前・事後学習をサポートする「キャリア教育実践プログラム」を提供し、多くの学校団体にご参加いただいております。キャリア教育があったかなかったかという認知にも関係してくるかと思いますが、体験するだけではなく、事前・事後授業を実施することで、こども達が体験を自分ごととして考えられるようになるのではと感じています。こちらについて、ご意見をお聞かせください。</p>
+                <p>日常と違う体験をすることはそもそもインパクトがあるので、キッザニアでの職業体験はこども達にとって楽しいことでしょう。しかし、ただ体験をさせただけだと、「楽しかった」イベントで終わる恐れもあります。体験するなかでの気づきを学習につなげて自分のものとできるかは、こども次第になってしまいます。</p>
+
+                <div class="single__img full"><img src="../assets/img/column/img-interview05.jpg" alt="" class="full"></div>
+
+                <p>せっかくの職業体験を意味あるものにするには、やはり事前の学習として体験の準備をしたり、事後の学習として体験の振り返りをしたりする機会を設け、計画的にこども達に働きかけることが必要だと思います。もちろん結果として、ある体験をこども達が自分にとって意味のないことだったと結論づけることもあるかもしれません。しかし、自分ごととして考えた結果ですから、決して無駄ではありません。自分にとっての意味を考えるように促す「しかけ」はどの瞬間でも必要なのだと思います。</p>
+                <p class="cB">小学生の事前学習では、「働く」という言葉への想起があまりなかったりネガティブだったりする傾向がありますが、その一方で、事後学習では想起する単語数が倍以上に増えたり、ネガティブな言葉がポジティブな言葉に変化したりすることが確認されています（<a href="https://www.kidzania.jp/corporate/common/pdf/KidZania_wp_2014.pdf" target="_blank">キッザニア白書2014</a>）。例えば中学校のケースでは、職場体験の事前学習としてキッザニアで体験をすることで、こども達に心構えができるというようなお話も伺っております。体験だけではなく、事前や事後の時間があり、体験を咀嚼することで、こども自身が体験を自分のものとすることが大切ですね。</p>
+                <p><a href="https://www.kidzania.jp/group_info/index.html">キッザニアでキャリア教育</a></p>
+
+                <div class="single__img full"><a href="https://www.kidzania.jp/group_info/index.html"><img src="../assets/img/column/img-interview06.jpg" alt=""></a></div>
+
+              </div>
+
+              <h2 id="page002-2" class="single__h2"><span>キッザニアでさまざまな職業を体験するメリットとは？</span></h2>
+
+              <div class="single__txt">
+                <p>キッザニアでは30分で1つの社会・職業を体験するため、さまざまな種類の体験ができます。さまざまな職業を体験することや、職業をこどもが自ら選択することの重要性についてお聞きしました。</p>
+                <p class="cB">キッザニアでは約100種類の社会・職業体験がありますが、1つの体験は約30分。素早く転職できますので（笑）、とにかく挑戦をして、自分の「好き」や「興味」「関心」を見つける場にしてほしいと願っています。このようにさまざまな体験ができることには意味があると考えてよいでしょうか。</p>
+                <p>大人はこども達に仕事に興味を持ってほしいと思いがちですが、そもそもこども達は自分の日常生活のなかにある仕事以外は知りようがありません。知らないものに興味を持つというのは大人でもむずかしいことだと思います。</p>
+
+                <div class="single__img full"><img src="../assets/img/column/img-interview15.jpg" alt="" class="full"></div>
+
+                <p>昔であれば、今よりも職住近接の御家庭も多かったでしょうから、大人の働きぶりを間近で見る機会もありました。今はそのような機会も減り、こどもの世界の中で認識できる仕事が限られている恐れがあります。そのような状況への変化が進んできているとしたら、キッザニアでさまざまな仕事の体験ができるのは、良い機会だと思います。</p>
+                <p>キッザニアでは仕事のエッセンスをこども達が体験できるようにデザインされていると伺っていますが、「職業体験はその職業への興味につながると思うか」（図2）という問いに対し、キッザニア体験をしたことがある人のほうが「興味につながる」と感じる傾向がみえたのは納得の結果です。</p>
+              </div>
+
+              <div class="single__img"><img src="../assets/img/column/img-interview03.png" alt="" class="full"></div>
+
+              <h3 id="page002-2-1" class="single__h3">キッザニア体験がキャリアの土台作りに</h3>
+
+              <div class="single__txt">
+                <p class="cB">好きなものを選んで体験すれば、興味も広がる可能性がありますね。<br>職業体験が、将来のキャリア選択に役立つかということについても調査結果がでていますが、この回答の傾向について、ご解説をお願いします。</p>
+                <p>「職業体験は将来のキャリア選択の役に立つと思うか」（図3）や「授業や職業体験施設で、自分で選んだ職業を体験することは大切だと思うか」（図4）という問いに対しても、キッザニア体験をしたことがある人の方が、肯定的な回答でした。こどもの頃に自分で選ぶ経験が基盤になるのではないかと思います。成長すれば、職業のみならずライフスタイルも自分で選択するわけですから、キッザニアで、自分で物事を決める点、そしてそれが合うのか合わないのかについて評価を繰り返す点あたりが、これらの意義を感じることにつながっているのではないかと思いました。自分で選ぶことがキャリア選択の“予行演習”として活きていればうれしいですね。</p>
+
+                <div class="single__img"><img src="../assets/img/column/img-interview08.png" alt="" class="full"></div>
+
+                <div class="single__img"><img src="../assets/img/column/img-interview09.png" alt="" class="full"></div>
+
+                <div class="single__img"><img src="../assets/img/column/img-interview10.jpg" alt="" class="full"></div>
+
+                <p class="cB">自分で選んで体験して、評価するという一連の流れを、キッザニアにいる間に繰り返すことができますね。その繰り返しの中で、自分なりの評価基準ができてくるのかなと思いました。</p>
+                <p>「自分なりの評価基準」で一番わかりやすいもののひとつは、同じパビリオンにもう一度行くという行動かなと思います。パビリオンを出す側も真剣勝負ですね。</p>
+                <p class="cB">こども達自身で、「何度も体験したい！」と思うようなパビリオンを探してもらえたら嬉しいです。</p>
+                <p class="cB"><a href="https://www.kidzania.jp/group_info/index.html">キッザニアでキャリア選択の予行演習</a></p>
+              </div>
+
+              <h3 id="page002-2-2" class="single__h3">職業キャリア自律性が今大切な理由</h3>
+
+              <div class="single__txt">
+                <p class="cB"><a href="https://www.kidzania.jp/corporate/common/pdf/KidZania_wp_2023.pdf" target="_blank">キッザニア白書2023</a>のテーマは、「こども時代の経験は、大人になってからも役立つのか？」ということで、職業自律性尺度についてのアンケートを実施しています。世間の一般的な大人向けセミナーでもキャリアの自律性に注目が集まっていますが、なぜ今なのでしょうか？</p>
+
+                <div class="single__img"><img src="../assets/img/column/img-interview16.jpg" alt="" class="full"></div>
+
+                <p>まず、誤解を恐れず平たく申し上げると、自己のキャリアを自らの意志と責任で決める姿勢のうち特に職業に関するものを”職業キャリア自律性”といいます。自律性はたしかに最近よく耳にするワードですね。行き先の見えない社会で不安だから、ということが自律性に注目する理由としてよく目にします。以前は学校を卒業し、定年まで同じ組織で勤務するというシナリオが自明のように思われていましたが、すべての組織が長く存在するわけではないですから、組織が示すキャリアパスとの整合性がとれなくなり、こうしたシナリオを皆が信じられなくなってきたということもあるのかもしれません。</p>
+              </div>
+
+              <h3 id="page002-2-3" class="single__h3">キャリア教育でこどもの自律性を育む上で大人が気を付けること</h3>
+
+              <div class="single__txt">
+                  <p class="cB">企業の側も変化をして、働く側も自律していかなくてはいけない、というストーリーに変化してきたのかもしれませんね。社会が多様化し複雑化する中で、キッザニアは、「体験をすること、そして自分で選ぶこと」がさらに大事になるというメッセージを、こども達に届けていきたいと考えています。その一つの手段として、キッザニア施設内にとどまらず、ご来場予定でご要望のある中学校には出前授業を実施し、キャリアについて考えることの大切さを伝えています。そういった場面で、私たちが気をつけると良いことなどはありますか？</p>
+                  <p>大人として気をつけたいのは、こどものなかから出てきた興味の芽を尊重してあげることだと思います。大人の目には先回りして抜いてしまったほうがいいように見えるものでも、いったんは尊重することが重要ではないでしょうか．キッザニアはパートナー企業と何年もかけてその企業のことがわかるように“角度”をつけてパビリオンを創り上げていると伺いました。こども達がパビリオンでアクティビティを体験すると、いろいろな角度から刺激が得られるはずです。これまでも意識されているとは思いますが、パビリオンでの経験が充実するよう、出前授業等ではさまざまな興味の芽を出すサポートに徹するとよいかと思います。</p>
+
+                  <div class="single__img"><img src="../assets/img/column/img-interview04.jpg" alt="" class="full"></div>
+
+                  <p class="cB">ここまで、キッザニア白書2023を元に、キッザニアとキャリア教育について、お話を伺いました。<br>最後に質問です。<br>最近、学校の先生からキッザニアを探究学習に利用できるかとお問い合わせをいただくのですが、キッザニアでの探究学習について、どのようにお考えでしょうか？</p>
+                  <p>学校で学んだことは知らず知らずのうちにこども達のうちに蓄積しています。そこから出た問いを拾いあげ、拡げるような問いかけができれば、キッザニアも探究学習の場として成立するのではないでしょうか。<br>そのような問いかけをするには、スタッフの方たちの力量が問われます。今、パビリオン担当のスーパーバイザーの方たちがこども達の“楽しい”を伸ばすために工夫している声がけがあるのであれば、それをスキルとして共有していくのも手でしょう。こども達から出てきた問いをどう拾うか、キッザニアにソリューションがあれば、学校とも共有できるのではないでしょうか。</p>
+              </div>
+
+              <div class="single__img"><img src="../assets/img/column/img-interview17.jpg" alt="" class="full"></div>
+
+              <div class="single__txt">
+                  <p class="cB">キッザニアの未来へ向けて、大切な宿題をいただいたように思います。こども達の素朴な疑問をうまく拾い上げ、こども達の好奇心を尊重するしかけをデザインとして組み込んでいけば、キッザニアでの探究学習も広がっていくのかもしれませんね。<br>まずは、キッザニアにかかわる全員がその道筋を探求して参りたいと思います。<br>本日は、ありがとうございました。<br><br><a href="https://www.kidzania.jp/corporate/whitepaper/" target="_blank">今回のコラムでもご紹介している「キッザニア白書2023」はこちらからご覧いただけます</a></p>
+              </div>
+
+              <!-- 記事詳細下部お役立ち資料 -->
+              <div class="useful">
+                  <h3 class="single__ttl">資料ダウンロード</h3>
+                  <div class="item">
+                      <div class="flex aiC">
+                          <figure class="item__img"><img src="../assets/img/column/school.png" alt=""></figure>
+                          <summary class="item__box">
+                              <div class="item__box--ttl">キャリア教育にご活用いただける<br>事前・事後学習資料付き！<br>学校団体向け資料は<br>以下よりダウンロードください</div>
+                          </summary>
+                      </div>
+                      <a href="https://form.kidzania.jp/school" class="more" target="_blank"><span>資料ダウンロード</span></a>
+                  </div>
+              </div>
+          </article>
+
+          <!-- サイドメニュー -->
+          <aside class="side-nav">
+
+            <div class="sticky">
+
+              {% include 'partial/slick-bnr.njk' %}
+            
+              <div class="blogList">
+                <h3 class="ttl-tertiary">そのほかの記事</h3>
+                <a href="./self_affirmation.html" class="flex aiC inherit item">
+                  <div class="item__img"><img src="../assets/img/column/img-self04.png" alt=""></div>
+                  <div class="item__ttl">キッザニアでの職業体験はこども達の自己肯定感を醸成する？</div>
+                </a>
+                <a href="./self-efficacy.html" class="flex aiC inherit item">
+                  <div class="item__img"><img src="../assets/img/column/img-efficacy06.png" alt=""></div>
+                  <div class="item__ttl">こども達の自己効力感を高めるには？キッザニア経験との関連性も解説</div>
+                </a>
+                <a href="./non_cognitive_skills.html" class="flex aiC inherit item">
+                  <div class="item__img"><img src="../assets/img/column/img-skills02.png" alt=""></div>
+                  <div class="item__ttl">非認知能力の醸成に大切なこととは？</div>
+                </a>
+                <a href="../column/" class="more">コラム一覧はこちら</a>
+              </div>
+            </div>
+          
+          </aside>
+
+      </div>
+  </section>
+</main>
+
+{% endblock %}

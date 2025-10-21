@@ -1,0 +1,72 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# 共通パーツ用相対パスの設定 #}
+{% set path = "../" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="column">
+  <section class="column__wrapper">
+    <div class="containers flex">
+
+      <!-- 投稿記事詳細メイン -->
+      <article class="main-conts article">
+
+        <h1 class="article__ttl">キッザニア 実践ガイド</h1>
+
+        <div class="article__wrap">
+
+          <a href="./kidsclub_eventidea.html" class="flex item">
+            <figure class="item__img"><img src="../assets/img/column/thumb-column01.png" alt=""></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024.8.1</span>
+                <span class="cat">実践ガイド</span>
+              </div>
+              <h2 class="item__box--ttl">こども会のイベントアイデア5選｜企画のポイントもご紹介</h2>
+              <h3 class="item__box--lead">本記事では、こども会で行うイベントについて、企画のポイントとイベントアイデアをご紹介します。「こども会のイベント企画で良いアイデアが思い浮かばない」「イベントの企画のポイントを知りたい」という方は本記事で詳細をご紹介しておりますので、ぜひご覧ください。</h3>
+            </summary>
+          </a>
+
+          <a href="./field_trip.html" class="flex item">
+            <figure class="item__img"><img src="../assets/img/column/img-field06.jpg" alt=""></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024.8.1</span>
+                <span class="cat">実践ガイド</span>
+              </div>
+              <h2 class="item__box--ttl">小学校の校外学習例</h2>
+              <h3 class="item__box--lead">キッザニアに来場される団体の約６割は小学校高学年でのご利用です。実際に来場いただいた小学校がどのような目的で利用されているのかご紹介します。</h3>
+            </summary>
+          </a>
+
+        </div>
+
+        
+      </article>
+
+      <!-- サイドメニュー -->
+      {% include 'partial/side-nav.njk' %}
+
+    </div>
+  </section>
+</main>
+
+{% endblock %}

@@ -1,0 +1,34 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  bdash
+  ----------------
+*/
+
+.bdash_form {
+
+  .page-item {
+    .page-item-label {
+      .page-item-required {
+        display: inline-block;
+        position: relative;
+        color: red;
+        &::after {
+          content: "必須";
+          color: #fff;
+          font-size: 11px;
+          font-weight: 700;
+          margin-left: 5px;
+          word-break: keep-all;
+          padding: 0 5px;
+          border: 0 rgba(0,0,0,0);
+          border-image: none;
+          border-radius: 20px;
+          background: red
+        }
+      }
+    }
+  }
+
+}
+

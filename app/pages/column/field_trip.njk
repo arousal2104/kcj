@@ -1,0 +1,182 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "他の学校がどのような活用をしているのか知りたい" %}
+{% set description = "キッザニアに来場される団体の約６割は小学校高学年でのご利用です。実際に来場いただいた小学校がどのような目的で利用されているのかご紹介します。" %}
+{% set keywords = "小学校、校外学習" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# 共通パーツ用相対パスの設定 #}
+{% set path = "../" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="column">
+  <section class="column__wrapper">
+      <div class="containers flex">
+
+          <!-- 投稿記事詳細メイン -->
+          <article class="main-conts single">
+
+              <h1 class="single__h1">小学校の校外学習例</h1>
+
+              <div class="flex fS aiC gap30 single__time">
+                <span class="time">2024.8.1</span>
+                <span class="cat">実践ガイド</span>
+                <a href="https://www.facebook.com/KidZania.japan" target="_blank" class="sns"><img src="../assets/img/column/fb.png" alt=""></a>
+              </div>
+
+              <div class="single__lead">キッザニアに来場される団体の約６割は小学校高学年でのご利用です。<br>実際に来場いただいた小学校がどのような目的で利用されているのかご紹介します。</div>
+
+              <div class="single__toc">
+                  <div class="single__toc--ttl">目次</div>
+                  <dl>
+                      <dt><a href="#page001">小学校の校外学習としてキッザニアに来場される例をご紹介</a></dt>
+                      <dd>
+                          <ul>
+                              <li><a href="#page001-1">【キッザニア東京】</a></li>
+                              <li><a href="#page001-2">【キッザニア甲子園】</a></li>
+                              <li><a href="#page001-3">【キッザニア福岡】</a></li>
+                          </ul>
+                      </dd>
+                      <dt><a href="#page002">小学校におすすめの事前・事後学習プログラムのご紹介</a></dt>
+                      <dd>
+                          <ul>
+                              <li><a href="#page002-1">キャリア教育実践プログラム</a></li>
+                              <li><a href="#page002-2">KidZania SDGs プログラム with School</a></li>
+                          </ul>
+                      </dd>
+                      <dt><a href="#page003">小学校の校外学習はキッザニアで</a></dt>
+                  </dl>
+              </div>
+
+              <h2 id="page001" class="single__h2"><span>小学校の校外学習としてキッザニアに来場される例をご紹介</span></h2>
+
+              <div class="single__txt">
+                <p>キッザニアはメキシコに端を発し、2024年4月現在世界17か国に26か所あります。国や地域によって体験できる仕事やサービスは異なりますが、職業体験を通じて得られる普遍的な価値が各地で認められており、日本では小学校の校外学習や修学旅行に多くご利用いただいております。<br>以下では、各施設でどのように小学校の校外学習にご利用いただいているか、事例をご紹介します。</p>
+              </div>
+
+              <h3 id="page001-1" class="single__h3">【キッザニア東京】</h3>
+
+              <div class="single__img"><img src="../assets/img/column/img-field01.jpg" alt="" class="full"></div>
+
+              <div class="single__txt">
+                <p>キッザニア東京は、2006年10月に日本初のキッザニアとして江東区豊洲  にあるアーバンドックららぽーと豊洲内にオープンしました。企業が出展する約60のパビリオンで、こども達は約100種類の仕事やサービスを体験できます。</p>
+                <p><b>キッザニア東京があるエリアは、周辺に多くの施設があり、他の施設とあわせて来場されるケースが多数あります。</b>例えば、国会議事堂や豊洲市場の見学、防災教育に関する体験学習施設、科学館、大型劇場などが車で30分以内の距離にあるので、同日にあわせて来場することで充実した1日を過ごすことができます。<br>なおその場合、キッザニアでの体験の受付が先着順のため、行程を組む際には、キッザニア東京を先に訪問するスケジュールにするのがおすすめです。</p>
+              </div>
+
+              <h3 id="page001-2" class="single__h3">【キッザニア甲子園】</h3>
+
+              <div class="single__img"><img src="../assets/img/column/img-field02.jpg" alt="" class="full"></div>
+
+              <div class="single__txt">
+                <p>キッザニア甲子園は、2009年3月に兵庫県西宮市の甲子園球場に程近いららぽーと甲子園内にオープンしました。キッザニア東京と共通のオフィシャルパートナーのほか、関西地方に拠点を置く地元企業も出展しており、東京と同様に約100種類の体験ができます。</p>
+                <p><b>キッザニア甲子園では、1～3月は卒業遠足での利用が多数あります。</b>中学校進学を控えた小学6年生が、自己理解を深めて次のステップに進む準備として活用いただいています。</p>
+                <p>また、4～6月の春先に来場いただくと、新しいクラスメイトとのチームビルディングにも繋がり、新学年の良いスタートにもなります。</p>
+              </div>
+
+              <h3 id="page001-3" class="single__h3">【キッザニア福岡】</h3>
+
+              <div class="single__img"><img src="../assets/img/column/img-field03.jpg" alt="" class="full"></div>
+
+              <div class="single__txt">
+                <p>キッザニア福岡は、2022年7月に博多駅から程近い福岡市・那珂  にあるららぽーと福岡内にオープンしました。約70種類のリアルな体験  ができ、キッザニア東京・甲子園にはない先端技術を学ぶことができるパビリオンもあります。</p>
+                <p>キッザニア福岡では、10歳を迎えたことを記念する行事である<b>「2分の1成人式」の一環でのご利用があります。キッザニアでの多種多様な職業体験が、将来を具体的に考えるきっかけになり、自己理解を深めた上で「2分の1成人式」に臨むことができます。</b></p>
+                <p>また、6年生での卒業遠足もかねて、小学校のキャリア教育課程の集大成としてご来場されるケースもあります。高学年でご来場の学校には、事前・事後学習をサポートする教材をご活用いただくことをおすすめしています。</p>
+              </div>
+
+              <h2 id="page002" class="single__h2"><span>小学校におすすめの事前・事後学習プログラムのご紹介</span></h2>
+
+              <div class="single__txt">
+                <p>キッザニアでの体験の効果を最大化するため、サポートをする教材を無料で提供しています。校外学習の事前と事後に考えを深める時間を取ることで、「楽しい」だけで終わらせず、「学び」に繋げることができます。</p>
+              </div>
+
+              <h3 id="page002-1" class="single__h3">キャリア教育実践プログラム</h3>
+
+              <div class="single__img"><img src="../assets/img/column/img-field04.png" alt=""></div>
+
+              <div class="single__txt">
+                <p>キャリア教育実践プログラムは、<b>「働く」イメージを具体化させて自己理解を深めることのできる全９種類のワークシート集です。</b><br>1シート45分間で完結するため、ご来場目的に応じて自由に組み合わせることができます。<br>一例として、事前・事後学習で「働く」から連想される単語を書き出してもらうと、事前学習では「働く」イメージが漠然としていた児童も、事後学習ではより鮮明なイメージを持てるようになります。</p>
+                <p>実際に、事前学習では働くことについて「大変」「つらい」「残業」など、ネガティブな単語を想起し、イメージする単語数も少なかった児童が、事後学習では「責任」「やりがい」「人の役に立つ」「協力」など、<b>ポジティブなイメージを持つようになり、単語数も増えた事例があります。</b></p>
+              </div>
+
+              <h3 id="page002-2" class="single__h3">KidZania SDGs プログラム with School</h3>
+
+              <div class="single__img"><img src="../assets/img/column/img-field05.png" alt=""></div>
+
+              <div class="single__txt">
+                <p>SDGsの視点で、<b>「働く」体験から世の中の課題を考えてより良い未来を作るために自分は何ができるかを考えることのできる、全11種類のワークシート集です。</b><br>こちらも1シート45分間で完結するので、来場目的に応じて自由に組み合わせることができます。</p>
+                <p>事前学習では社会課題と自分の未来を切り離して考えていた児童も、事後学習では世界の課題を自分事として考えられるようになり、未来の働く自分を想像できるようになります。</p>
+              </div>
+
+              <div class="single__img"><img src="../assets/img/column/img-field06.jpg" alt="" class="full"></div>
+
+              <div class="single__txt">
+                <p>例えば、将来小学校の先生になりたいと思っている児童が、キッザニアで通信会社の仕事を体験した後、将来的にその仕事を通じてどんなことを達成したいかという質問に「世界中のこどもがオンラインで授業を受けられるようにする」と答えるなど、<b>体験した仕事と自分の未来を関連付けて考えられるようになった</b>事例があります。</p>
+              </div>
+
+              <h2 id="page003" class="single__h2"><span>小学校の校外学習はキッザニアで</span></h2>
+
+              <div class="single__txt">
+                <p>以上、ご紹介したように、キッザニアは学年や来場時期によってさまざまな目的でご利用いただいております。本物さながらのリアルな環境で、児童一人ひとりが主体的に活動していただけますのでぜひ校外学習の行き先にキッザニアをご検討ください。</p>
+                <p>キッザニアの団体利用に関する詳細はこちらの資料をご覧ください。</p>
+              </div>
+
+              <!-- 記事詳細下部お役立ち資料 -->
+              <div class="useful">
+                  <h3 class="single__ttl">資料ダウンロード</h3>
+                  <div class="item">
+                      <div class="flex aiC">
+                          <figure class="item__img"><img src="../assets/img/column/school.png" alt=""></figure>
+                          <summary class="item__box">
+                              <div class="item__box--ttl">キッザニア｜学校団体向け資料ダウンロード</div>
+                          </summary>
+                      </div>
+                      <a href="https://form.kidzania.jp/school?_gl=1*yy2wlg*_ga*MTAzOTA2MjA4MC4xNzA0OTQzOTUz*_ga_YWNJQSFJL2*MTcxMDQ5NDMzNC4yNy4xLjE3MTA0OTQzNjQuMC4wLjA." class="more" target="_blank"><span>資料ダウンロード</span></a>
+                  </div>
+              </div>
+          </article>
+
+          <!-- サイドメニュー -->
+          <aside class="side-nav">
+
+            <div class="sticky">
+
+              {% include 'partial/slick-bnr.njk' %}
+            
+              <div class="blogList">
+                <h3 class="ttl-tertiary">そのほかの記事</h3>
+                <a href="./interview01.html" class="flex aiC inherit item">
+                  <div class="item__img"><img src="../assets/img/column/img-interview12.jpg" alt=""></div>
+                  <div class="item__ttl">キッザニア経験とキャリア教育の認識 職業体験を意味あるものにするには</div>
+                </a>
+                <a href="./self_affirmation.html" class="flex aiC inherit item">
+                  <div class="item__img"><img src="../assets/img/column/img-self04.png" alt=""></div>
+                  <div class="item__ttl">キッザニアでの職業体験はこども達の自己肯定感を醸成する？</div>
+                </a>
+                <a href="./well-being.html" class="flex aiC inherit item">
+                  <div class="item__img"><img src="../assets/img/column/img-well04.png" alt=""></div>
+                  <div class="item__ttl">ウェルビーイングとは？教育で求められることを事例で紹介</div>
+                </a>
+                <a href="../column/" class="more">コラム一覧はこちら</a>
+              </div>
+            </div>
+          
+          </aside>
+          
+      </div>
+  </section>
+</main>
+
+{% endblock %}

@@ -1,0 +1,173 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "自己肯定感" %}
+{% set description = "" %}
+{% set keywords = "自己肯定感" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# 共通パーツ用相対パスの設定 #}
+{% set path = "../" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main id="kidsclub_eventidea" class="column">
+  <section class="column__wrapper">
+    <div class="containers flex">
+
+      <!-- 投稿記事詳細メイン -->
+      <article class="main-conts single">
+
+        <h1 class="single__h1">キッザニアでの職業体験はこども達の自己肯定感を醸成する？</h1>
+
+        <div class="flex fS aiC gap30 single__time">
+          <span class="time">2024.11.25</span>
+          <span class="cat">学びのヒント</span>
+          <a href="https://www.facebook.com/KidZania.japan" target="_blank" class="sns"><img src="../assets/img/column/fb.png" alt=""></a>
+        </div>
+
+        <div class="single__lead">
+          「キッザニア白書」は、キッザニアでの体験がこども達に与える影響を調査・分析した結果をまとめた報告書で、2014年からこれまでに5冊を発行してきました。最新の「キッザニア白書2023」では、小・中学生時代の職業体験が成人後の職業観にどのように影響を与えるかについて、定性および定量の両面から調査を行いました。今回のコラムでは、研究のご監修をされた立石慎治先生に、調査項目の中から自己肯定感についてご考察をいただきましたので紹介いたします。
+        </div>
+
+        <!-- <div class="single__img"><img src="../assets/img/column/thumb-column01.png" alt="" class="full"></div> -->
+
+        <div class="single__toc">
+          <div class="single__toc--ttl">目次</div>
+          <dl>
+            <!-- <dt><a href="#page1">キッザニア白書2023からわかる自己肯定感の関係</a></dt> -->
+            <dt><a href="#page2">自己肯定感とは</a></dt>
+            <dt><a href="#page3">キッザニアと自己肯定感</a></dt>
+            <dt><a href="#page4">キッザニアでこども達の自己肯定感を育もう</a></dt>
+          </dl>
+        </div>
+
+        <!-- <h2 id="page1" class="single__h2"><span>キッザニア白書2023からわかる自己肯定感の関係</span></h2>
+
+        <div class="single__txt">
+          <p>キッザニア白書2023はキャリア教育をテーマとして様々な項目について調査を行いました。その中でも話題とされることの多い「自己肯定感」について、とても興味深い結果がでています。<b>このコラムではその詳細について解説をご覧いただきます。</b></p>
+        </div> -->
+
+        <h2 id="page2" class="single__h2"><span>自己肯定感とは</span></h2>
+
+        <div class="single__txt">
+          <p>自分とはどういう存在なのかは、大人であっても時に悩む難問です。どういう存在であっても自分は自分であり、この自分でよいのだと受け止めることができるかは、生きていくうえで重要な感覚ではないでしょうか。<br>こうした<b>「自分が自分であって大丈夫という感覚」<a href="#num01" class="no-b"><sup class="cB">[1]</sup></a>のことを自己肯定感といいます。</b></p>
+          <p>自己肯定感については、論者によってさまざまな定義がなされつつも、広く関心を集めてきました。というのも、日本の青少年世代はこうした「自分であって大丈夫」という感覚を持てていないのではないかということが、各種の社会調査によく表れているからです。<br>たとえばこども家庭庁の調査<a href="#num02" class="no-b"><sup class="cB">[2]</sup></a>では、<b>「私は、自分自身に満足している」や「今の自分が好きだ」といった設問に肯定的に回答した日本のこどもはおよそ５割で、諸外国のこどもの７割が肯定的に回答しているのに比べて低い値が出ています。</b></p>
+          <p class="single__img"><img src="../assets/img/column/img-self05.png" alt="" class="full"></p>
+          <p>図：我が国と諸外国のこどもと若者の意識に関する調査<br>出典：<a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/d0d674d3-bf0a-4552-847c-e9af2c596d4e/3b48b9f7/20240620_policies_kodomo-research_02.pdf" target="_blank" class="cB">こども家庭庁（2024）（参照2024-09-17）</a></p>
+          <p>この青少年世代の自己肯定感の低さを受けて、教育再生実行会議は第十次提言<a href="#num03" class="no-b"><sup class="cB">[3]</sup></a>でこうした調査結果に触れつつ、自己肯定感に二側面があること―勉強やスポーツ等を通じて他者と競い合うなど、自らの力の向上に向けて努力することで得られる達成感や他者からの評価等を通じて育まれる自己肯定感と、自らのアイデンティティに目を向け、自分の長所のみならず短所を含めた自分らしさや個性を冷静に受け止めることで身に付けられる自己肯定感―に触れ、<b>「他者に対する理解や他者から謙虚に学ぶ姿勢を大切にしつつ、何事にも積極的にチャレンジし、自らを高めていく姿勢を身に付けることが大切」</b>であると述べています。</p>
+          <p>このように、政策的にも「自己肯定感」は重視されています。少し古いですが、中央教育審議会のある答申<a href="#num04" class="no-b"><sup class="cB">[4]</sup></a>では<b>「学習や労働といった具体的な対象への意欲の減退だけでなく、成長の糧となる様々な試行錯誤に取り組もうとする意欲そのものが減退している」こと、「その背景には、青少年の自己肯定感の低さ」があること</b>を指摘しています。</p>
+          <p>また、上述の「教育再生実行会議第十次提言」<a href="#num03" class="no-b"><sup class="cB">[3]</sup></a>でも、「これからの学校には、一人ひとりの児童生徒が自分の良さや可能性を認識するとともに、あらゆる他者を価値のある存在として尊重し、多様な人々と協働しながら様々な社会的変化を乗り越え、豊かな人生を切り拓ひらき、持続可能な社会の創り手となることができるようにすることが求められる」とし、<b>「各学校が、学習指導要領の理念を踏まえ、子供たちの自己肯定感を育むことを目標として掲げつつ、日頃の教育活動を行っていくことが大切である」</b>と述べています。<br>このように、自己肯定感は現代においても注目すべきことがらのひとつであり続けています。</p>
+        </div>
+
+        <h2 id="page3" class="single__h2"><span>キッザニアと自己肯定感</span></h2>
+
+        <div class="single__txt">
+          <p>自己肯定感は、「キッザニアが未来を拓くこども達に“持ってもらいたい”と考える「生きる力」の構成要素」である『10Values』のひとつでもあります。</p>
+          <p class="single__img"><img src="../assets/img/column/img-well01.png" alt="" class="full"></p>
+          <p>つまり、<b>キッザニアの各パビリオンで経験できるさまざまな仕事・サービス体験は、自己肯定感が育まれることを重視している</b>とも言えます。</p>
+          <p>それでは、実際にキッザニア経験をすることがそのような自己肯定感の醸成に影響するのでしょうか。KCJ GROUP（株）アカデミーラボが2022年に実施した「キッザニア卒業生へのアンケート調査」<a href="#num05" class="no-b"><sup class="cB">[5]</sup></a>には、自己肯定感に関係する質問項目<a href="#num06" class="no-b"><sup class="cB">[6]</sup></a>が含まれています。具体的には、"私には良いところがある"、"今の自分が好きだ"、"私には「私らしさ」がある"、"私は人に好かれていると思う"、"私には誰にも負けないもの（こと）がある"、"私は、自分の個性を大事にしたい"、"私は自分のことは自分で決めたいと思う"、"私は、自分の将来に希望を持っている"の計８問です。15歳までのキッザニア経験が、20代の頃の自己肯定感に影響するのでしょうか。確認してみましょう。</p>
+          <p class="single__img"><img src="../assets/img/column/img-self02.png" alt="" class="full"></p>
+          <p>図：キッザニア卒業生へのアンケート調査</p>
+          <p>図は、キッザニア経験の有無別に、自己肯定感に関連する項目に対する回答の割合を示したものです。一見して<b>どの質問についても肯定的な回答（「すごくそう思う」と「そう思う」）の割合は、キッザニア経験がある者のほうが多いことがわかります</b><a href="#num07" class="no-b"><sup class="cB">[7]</sup></a>。</p>
+          <p>さらに、これらの項目の回答傾向の背後にある共通の因子を「自己肯定感」と見なして<a href="#num08" class="no-b"><sup class="cB">[8]</sup></a>、キッザニア経験の有無別に示したのが以下の図です。こちらも一見してわかるとおり、キッザニア経験がある者のほうが「自己肯定感」が高いことがわかります（自己肯定感の平均値；キッザニア経験あり0.27，なし-0.27）<a href="#num09" class="no-b"><sup class="cB">[9]</sup></a>。</p>
+          <p class="single__img"><img src="../assets/img/column/img-self03.png" alt="" class="full"></p>
+          <p>図：自己効力感得点の回答分布</p>
+          <p>具体的には、キッザニアでのどのような経験がこうした自己肯定感の醸成につながったかはアンケート調査からはわかりませんが、キッザニアの各体験が「自分にできる仕事があるという発見と、さまざまなアクティビティの体験やスーパーバイザーの声がけから、チャレンジが重要だという認識」につながりうることや、「さまざまな価値観を持つこども達がお互いに認め合い、協力しながら働くことが求められ」ること（<a href="./well-being.html" class="cB">ウェルビーイング教育に関するコラム参照</a>）などを踏まえると、もしかしたら<b>「一人ひとりの児童生徒が自分の良さや可能性を認識するとともに、あらゆる他者を価値のある存在として尊重し、多様な人々と協働しながら様々な社会的変化を乗り越え」（教育再生実行会議第十次提言）る予行演習になったこどももなかにはいたかもしれません。</b></p>
+          <p class="single__img right"><a href="#page-end" class="cB">執筆者：立石 慎治先生</a><br><img src="../assets/img/column/img-self04.png" alt="" class="full"></p>
+        </div>
+
+        <h2 id="page4" class="single__h2"><span>キッザニアでこども達の自己肯定感を育もう</span></h2>
+
+        <div class="single__txt">
+          <p>冒頭であげられた、こども家庭庁の調査結果からは、自己肯定感について、他国とは異なる日本のこども達の意識が見えてきます。日本のこども達には「自分を好き」または「自分に満足している」という前向きな意見が少なく、自己肯定感が総じて低いという特徴があるのです。</p>
+          <p>この点は政府の教育指針でも議論されていて、持続可能な未来社会のためにも、<b>こども達の自己肯定感を高めるための取り組みが必要とされています。</b></p>
+          <p>キッザニア白書2021のアンケート調査によると、<b>キッザニアでさまざまなアクティビティを体験したこども達は、成人してからも自己肯定感が高い傾向があることが見えてきました。</b><br>自己肯定感に関するどの項目を見ても、キッザニア体験者はそうでない人たちと比較して、肯定的な回答の割合が高くなっています。では、キッザニアでのどのような体験が、こども達の自己肯定感を高めるのでしょうか？</p>
+          <p>それぞれのアクティビティにチャレンジするときに、こども達は、最初は自分一人で取り組みます。やがて活動に慣れてくると、徐々に同じ体験をする仲間と協力するようになります。その結果相手の意見を尊重し、代わりに自分を認めてもらうことを学びます。</p>
+          <p>また、自分だけでは解決できない問題は、周囲の仲間やスーパーバイザー（こども達の“ちょっと先輩”という立場で仕事をいっしょにやり遂げるキッザニア体験をサポートするスタッフです。）がサポートしてくれるでしょう。そうして1つのアクティビティに挑戦した先には、自分なりの達成感というゴールが待っています。<br>この<b>達成感こそが、こども達の自己肯定感を高める最も重要な要素</b>といえるでしょう。</p>
+          <p><b>キッザニアでは1つの活動を体験するごとに、こども達はチャレンジ精神を高め、仲間との相互理解や自分に対する自信を深めます。そしてちょっとずつ成長します。<br>こども達の自己肯定感を高めるためのさまざまな体験が、キッザニアにはいっぱい詰まっているのです。</b></p>
+          <p>自己肯定感に関する今回のコラムでは、キッザニアでの職業体験がどのように自己肯定感の醸成に寄与するかについてアンケート調査の結果をもとにお伝えしました。キッザニアでの体験が成人後の自己肯定感に与える影響は高い傾向にあり、キッザニア卒業生は、自己をポジティブに受け入れている様子がうかがえました。<br>キッザニアはこれからも、こども達が生きる力を育む場であり続けることを目指しています。キッザニアでの体験を通じて、こども達が自己肯定感を高め、自信を持って未来を切り拓いていく姿を応援していきます。</p>
+        </div>
+
+        
+        
+        <!-- 記事詳細下部お役立ち資料 -->
+        <div class="useful">
+          <h3 class="single__ttl">資料ダウンロード</h3>
+          <div class="item">
+            <div class="flex aiC">
+              <figure class="item__img"><img src="../assets/img/column/school.png" alt=""></figure>
+              <summary class="item__box">
+                <div class="item__box--ttl">キッザニア｜学校団体向け資料ダウンロード</div>
+              </summary>
+            </div>
+            <a href="https://form.kidzania.jp/school" class="more" target="_blank"><span>資料ダウンロード</span></a>
+          </div>
+        </div>
+
+        <div class="single__txt">
+          <span class="cB">出典）</span>
+          <ul class="cB num">
+            <li id="num01"><a href="https://www.ritsumei.ac.jp/ss/sansharonshu/assets/file/2009/45-1_03-02.pdf" target="_blank">高垣忠一郎（2009）「退職記念最終講義 私の心理臨床実践と「自己肯定感」」『立命館産業社会論集』45(1): 3-14.</a></li>
+            <li id="num02"><a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/d0d674d3-bf0a-4552-847c-e9af2c596d4e/3b48b9f7/20240620_policies_kodomo-research_02.pdf" target="_blank">こども家庭庁（2024）『我が国と諸外国のこどもと若者の意識に関する調査（令和5年度）』（参照2024-09-17）</a></li>
+            <li id="num03"><a href="https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/gijiroku/__icsFiles/afieldfile/2017/06/27/1387211_07_1.pdf" target="_blank">教育再生実行会議（2017）『自己肯定感を高め、自らの手で未来を切り拓く子供を育む教育の実現に向けた、学校、家庭、地域の教育力の向上（第十次提言）』</a></li>
+            <li id="num04"><a href="https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/toushin/07020115.htm" target="_blank">中央教育審議会（2007）「次代を担う自立した青少年の育成に向けて（答申）」</a></li>
+            <li id="num05">調査は20代の職がある者1,000名（キッザニア来場経験者500名・未来場者500名）を対象に，2022年10月の間にWebアンケートの形態で実施した．関連情報は『<a href="https://www.kidzania.jp/corporate/common/pdf/KidZania_wp_2023.pdf" target="_blank">キッザニア白書2023</a>』を参照のこと。</li>
+            <li id="num06">設問項目は，<a href="https://twcpe.repo.nii.ac.jp/record/821/files/09_kiyo_42_51-60_KUBA.pdf" target="_blank">久芳恵美子ほか (2007)「小、中、高校生の自己肯定感に関する研究」『東京女子体育大学・東京女子体育短期大学紀要』42: 51-60．</a>及び、都築典絵ほか (2021)「自己肯定感を育むための３領域からのアプローチ ー自己肯定感尺度の検討―」Journal of Human Environmental Studies, 19(2): 141-147．の教示文を引用又は参考のうえでアカデミーラボ及び立石助教が協議のうえで設定した。</li>
+            <li id="num07">「すごくそう思う」に４点，「そう思う」に３点，「そう思わない」に２点，「全くそう思わない」に１点を割り当て，キッザニア経験の有無を説明変数，各設問を被説明変数としたウェルチのt検定を行ったところ，すべての変数で1%水準で統計的に有意であることが確かめられた。</li>
+            <li id="num08">Kaiser-Meyer-Olkin(KMO)の標本妥当性は0.92であったため，因子分析を行った．MAPからは１因子構造が適切であることが示唆されたため，１因子を指定し最小残差法で推定したうえで因子得点を求めた。</li>
+            <li id="num09">ウェルチのt検定の結果，統計的に有意な結果であることが確かめられた（t = 9.3566, df = 996.17, p-value = 0.00）</li>
+          </ul>
+        </div>
+
+        <h2 id="page-end" class="single__h2"><span>【執筆・監修者紹介】立石 慎治 先生<br>（筑波大学 図書館情報メディア系 助教）</span></h2>
+
+        <div class="single__txt">
+          <p>立石先生の詳しいご紹介は<a href="./interview01.html" class="cB">こちら</a>です。</p>
+        </div>
+
+      </article>
+
+      <!-- サイドメニュー -->
+      <aside class="side-nav">
+
+        <div class="sticky">
+
+          {% include 'partial/slick-bnr.njk' %}
+        
+          <div class="blogList">
+            <h3 class="ttl-tertiary">そのほかの記事</h3>
+            <a href="./self_regulated_learning.html" class="flex aiC inherit item">
+              <div class="item__img"><img src="../assets/img/column/img-self01.png" alt=""></div>
+              <div class="item__ttl">自己調整学習で見つけるこども達に最適な学び方とは？</div>
+            </a>
+            <a href="./interview01.html" class="flex aiC inherit item">
+              <div class="item__img"><img src="../assets/img/column/img-interview12.jpg" alt=""></div>
+              <div class="item__ttl">キッザニア経験とキャリア教育の認識|職業体験を意味あるものにするには</div>
+            </a>
+            <a href="./self-efficacy.html" class="flex aiC inherit item">
+              <div class="item__img"><img src="../assets/img/column/img-efficacy06.png" alt=""></div>
+              <div class="item__ttl">こども達の自己効力感を高めるには？キッザニア経験との関連性も解説</div>
+            </a>
+            <a href="../column/" class="more">コラム一覧はこちら</a>
+          </div>
+        </div>
+      
+      </aside>
+
+    </div>
+  </section>
+</main>
+
+{% endblock %}

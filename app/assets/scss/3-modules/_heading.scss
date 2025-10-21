@@ -1,0 +1,75 @@
+@use "../1-tools/vars";
+@use 'sass:math';
+/*
+  ----------------
+  各　見出し
+  ----------------
+*/
+.ttl-primary {
+	font-size: 42px;
+	font-weight: 700;
+	line-height: 1.5;
+  text-align: center;
+	margin-bottom: 40px;
+	@media #{vars.$sp} {
+		font-size: 24px;
+		margin-bottom: 20px;
+	}
+  &.cW {
+    color: #fff;
+  }
+}
+
+.ttl-secondary {
+	font-size: 32px;
+	line-height: math.div(38, 20);
+	font-weight: 700;
+	text-align: center;
+	margin-bottom: 40px;
+	@media #{vars.$sp} {
+		font-size: 20px;
+		margin-bottom: 20px;
+	}
+  &.cW {
+    color: #fff;
+  }
+}
+
+.ttl-tertiary {
+	font-size: 20px;
+	font-weight: 700;
+	margin-bottom: 30px;
+	@media #{vars.$sp} {
+		font-size: 16px;
+		margin-bottom: 15px;
+	}
+  &.cW {
+    color: #fff;
+  }
+}
+
+.ttl-quaternary {
+	
+}
+
+.ttl-quinary {
+	
+}
+
+.lead {
+	font-size: 18px;
+	font-weight: 500;
+	text-align: center;
+	margin-bottom: 30px;
+	@media #{vars.$sp} {
+		font-size: 14px;
+		margin-bottom: 15px;
+	}
+  &.cW {
+    color: #fff;
+  }
+}
+
+.note {
+	font-size: 12px;
+}
